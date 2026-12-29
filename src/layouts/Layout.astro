@@ -15,8 +15,10 @@ const ogImage = new URL('/og-image.jpg', Astro.site ?? Astro.url);
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-  <link rel="icon" href="/favicon.ico" />
+  <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png" />
+  <link rel="icon" type="image/png" sizes="512x512" href="/favicon-512.png" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   <!-- ANALYTICS: pega aquí el código de Google Analytics (GA4) y/o Meta Pixel -->
   <!-- Ejemplo GA4: <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script> -->
   <!-- Ejemplo Meta Pixel: <script is:inline>/* código del píxel */</script> -->
