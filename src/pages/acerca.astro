@@ -4,24 +4,41 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 
 const formacion = [
-  { titulo: 'Título de la formación', lugar: 'Institución', periodo: 'Año' },
-  { titulo: 'Título de la formación', lugar: 'Institución', periodo: 'Año' },
+  { titulo: 'Especialista en Medicina (Ortopedia)', lugar: 'Universidad Nacional Autónoma de México (UNAM). Residencia en Traumatología y Ortopedia, Hospital Juárez de México', periodo: '2020-2024' },
+  { titulo: 'Médico Cirujano y Partero', lugar: 'Centro Interdisciplinario de Ciencias de la Salud, Instituto Politécnico Nacional', periodo: '2010-2015' },
+  { titulo: 'Bachillerato Tecnológico: Técnico en Ecología', lugar: 'CECyT No. 6 «Miguel Othón de Mendizábal», Instituto Politécnico Nacional', periodo: '2007-2010' },
+];
+
+const certificaciones = [
+  { titulo: 'Certificación por el Consejo Mexicano de Ortopedia y Traumatología', lugar: 'Registro 1/7893/25', periodo: '2025' },
+  { titulo: 'Cédula profesional de especialidad 14915067', lugar: 'Especialidad en Medicina (Ortopedia), UNAM. Dirección General de Profesiones, SEP', periodo: '2025', url: 'https://cedulaprofesional.sep.gob.mx/' },
+  { titulo: 'Cédula profesional 11106113', lugar: 'Médico Cirujano y Partero, Instituto Politécnico Nacional. Dirección General de Profesiones, SEP', periodo: '2018', url: 'https://cedulaprofesional.sep.gob.mx/' },
+];
+
+const experiencia = [
+  { titulo: 'Médico ortopedista y traumatólogo', lugar: 'Hospital Antara Tecámac. Consulta y cirugía, principalmente traumatología; ayudante en artroscopias y reemplazos de rodilla y cadera', periodo: '2025 - actual' },
+  { titulo: 'Residencia médica en Traumatología y Ortopedia', lugar: 'Hospital Juárez de México, con aval de la Facultad de Medicina de la UNAM', periodo: '2020-2024' },
+  { titulo: 'Atención médica de primer contacto durante la pandemia de COVID-19', lugar: 'México', periodo: '2019-2020' },
+  { titulo: 'Médico general', lugar: 'Secretaría de Salud de la Ciudad de México', periodo: '2016-2019' },
 ];
 
 const cursos = [
-  { titulo: 'Nombre del curso o congreso', lugar: 'Institución u organizador', periodo: 'Año', url: '' },
-  { titulo: 'Nombre del curso o congreso', lugar: 'Institución u organizador', periodo: 'Año', url: '' },
+  { titulo: '3er Taller de técnica artroscópica y mini open para colocación de malla Hyalofast', lugar: 'Centro de adiestramiento quirúrgico Surgical Skills', periodo: 'Ago 2025' },
+  { titulo: 'Congreso de la Federación Mexicana de Colegios de Ortopedia y Traumatología (FEMECOT)', lugar: 'Cancún, México', periodo: 'Oct 2024' },
+  { titulo: 'XVII Congreso Nacional de Residentes en Ortopedia y Traumatología', lugar: 'Colegio Mexicano de Ortopedia y Traumatología', periodo: 'Ene 2024' },
 ];
 
 const articulos = [
-  { titulo: 'Título del artículo', lugar: 'Revista o publicación', periodo: 'Año', url: '' },
-  { titulo: 'Título del artículo', lugar: 'Revista o publicación', periodo: 'Año', url: '' },
+  { titulo: 'Fractura bilateral de hueso piramidal del carpo con manejo conservador: reporte de un caso infrecuente', lugar: 'Trabajo libre aceptado, XXXV Congreso de Ortopedia y Traumatología', periodo: 'Oct 2025' },
+  { titulo: 'Fractura supracondílea de fémur distal en paciente de 91 años tratada con aloinjerto de peroné no vascularizado', lugar: 'Trabajo libre aceptado, XXXV Congreso de Ortopedia y Traumatología', periodo: 'Oct 2025' },
 ];
 
 const secciones = [
   { id: 'formacion', titulo: 'Formación académica', items: formacion },
+  { id: 'certificaciones', titulo: 'Certificaciones y cédulas', items: certificaciones },
+  { id: 'experiencia', titulo: 'Experiencia profesional', items: experiencia },
   { id: 'cursos', titulo: 'Cursos y congresos', items: cursos },
-  { id: 'articulos', titulo: 'Artículos y publicaciones', items: articulos },
+  { id: 'articulos', titulo: 'Trabajos presentados', items: articulos },
 ];
 ---
 <Layout
